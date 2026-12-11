@@ -1,0 +1,12 @@
+bin/
+*.log
+*.db
+*.sqlite
+/vendor/
+.env
+.idea/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
